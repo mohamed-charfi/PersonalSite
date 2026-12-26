@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quiz de 12 questions sur les bases du Web (HTML, CSS, JavaScript) – site de Mohamed Charfi.">
+  <title>Quiz – Mohamed Charfi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a class="logo" href="index.html">
+        <span class="logo-fort">Mohamed Charfi</span>
+        <span class="logo-faible">Site web personnel</span>
+      </a>
+      <nav class="navigation" aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="experiences.html">Expériences</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières &amp; TP</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html" class="active" aria-current="page">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="conteneur">
+    <section class="intro-page">
+      <h1>Quiz : les bases du Web</h1>
+      <p>12 questions à choix unique sur le HTML, le CSS et le JavaScript. Cochez une réponse par question, puis cliquez sur « Valider » pour obtenir votre note et voir la correction.</p>
+    </section>
+    <section class="bloc" aria-labelledby="titre-quiz">
+      <h2 class="titre-section" id="titre-quiz">Questionnaire</h2>
+      <p class="texte-doux"><strong>Thème :</strong> les bases du Web (HTML, CSS, JavaScript) — 12 questions à choix unique.</p>
+      <form id="quiz-form" novalidate>
+        <div class="quiz" id="zone-questions"></div>
+        <div class="barre-actions">
+          <button type="submit" class="bouton" id="bouton-valider">Valider mes réponses</button>
+          <button type="button" class="bouton bouton-secondaire cache" id="bouton-recommencer">Recommencer</button>
+        </div>
+      </form>
+      <section class="resultat cache" id="resultat" tabindex="-1" aria-labelledby="titre-resultat">
+        <h2 id="titre-resultat">Résultat</h2>
+        <div id="contenu-resultat" aria-live="polite"></div>
+      </section>
+    </section>
+    <section class="bloc" aria-labelledby="titre-regles">
+      <h2 class="titre-section" id="titre-regles">Règles du quiz</h2>
+      <div class="deux-colonnes">
+        <article class="carte">
+          <h3>Comment ça marche ?</h3>
+          <ul class="liste">
+            <li>Le quiz contient <strong>12 questions</strong> à choix unique (une seule réponse par question).</li>
+            <li>Vous pouvez valider même si certaines questions sont sans réponse : elles seront signalées en jaune.</li>
+            <li>La note est ramenée sur <strong>20</strong> et la correction détaillée s'affiche sous chaque question.</li>
+            <li>Le bouton <strong>Recommencer</strong> efface vos réponses et remet le quiz à zéro.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="conteneur pied-contenu">
+      <p>© 2026 Mohamed Charfi – Site web personnel. Tous droits réservés.</p>
+      <p><a href="contact.html">Me contacter</a> · <a href="temoignage.html">Témoignage IIT</a></p>
+    </div>
+  </footer>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

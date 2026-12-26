@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulaire de contact pour envoyer un message à Mohamed Charfi.">
+  <title>Contact – Mohamed Charfi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a class="logo" href="index.html">
+        <span class="logo-fort">Mohamed Charfi</span>
+        <span class="logo-faible">Site web personnel</span>
+      </a>
+      <nav class="navigation" aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="experiences.html">Expériences</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières &amp; TP</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="conteneur">
+    <section class="intro-page">
+      <h1>Contact</h1>
+      <p>Une question, une proposition de stage ou simplement envie d'échanger ? Remplissez le formulaire ci-dessous.</p>
+    </section>
+    <section class="bloc" aria-labelledby="titre-formulaire">
+      <h2 class="titre-section" id="titre-formulaire">M'envoyer un message</h2>
+      <div class="deux-colonnes">
+        <form id="formulaire-contact" class="formulaire" action="https://formspree.io/f/mgayrnkg" method="POST">
+          <p class="message-info cache" id="message-info">
+            <strong>Formulaire non configuré :</strong> remplacez <code>VOTRE_ID_FORMSPREE</code> dans l'attribut
+            <code>action</code> du formulaire par votre identifiant Formspree (explications dans le README).
+          </p>
+          <input type="hidden" name="_subject" value="Nouveau message depuis le site web personnel">
+          <div class="champ">
+            <label for="nom">Nom <span class="obligatoire" aria-hidden="true">*</span></label>
+            <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Votre nom et prénom" required minlength="2" aria-describedby="erreur-nom">
+            <p class="erreur-champ" id="erreur-nom" aria-live="polite"></p>
+          </div>
+          <div class="champ">
+            <label for="email">Email <span class="obligatoire" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="nom@exemple.com" required aria-describedby="erreur-email">
+            <p class="erreur-champ" id="erreur-email" aria-live="polite"></p>
+          </div>
+          <div class="champ">
+            <label for="sujet">Sujet <span class="obligatoire" aria-hidden="true">*</span></label>
+            <input type="text" id="sujet" name="sujet" placeholder="Ex. : Question sur votre projet" required minlength="3" aria-describedby="erreur-sujet">
+            <p class="erreur-champ" id="erreur-sujet" aria-live="polite"></p>
+          </div>
+          <div class="champ">
+            <label for="message">Message <span class="obligatoire" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" placeholder="Écrivez votre message ici (10 caractères minimum)..." required minlength="10" aria-describedby="erreur-message"></textarea>
+            <p class="erreur-champ" id="erreur-message" aria-live="polite"></p>
+          </div>
+          <input class="piege" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="texte-petit texte-doux">Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+          <div class="barre-actions">
+            <button type="submit" class="bouton">Envoyer le message</button>
+            <button type="reset" class="bouton bouton-secondaire">Effacer</button>
+          </div>
+          <p id="statut-envoi" class="cache" aria-live="polite"></p>
+        </form>
+        <div class="pile">
+          <aside class="encadre" aria-labelledby="titre-autres">
+            <h3 id="titre-autres">Autres moyens de me contacter</h3>
+            <ul class="liste-infos">
+              <li><strong>Email :</strong> <a href="mailto:mcharfi212@gmail.com">mcharfi212@gmail.com</a></li>
+              <li><strong>Localisation :</strong> Sfax</li>
+            </ul>
+            <p class="texte-petit">
+              Retrouvez aussi mes profils sur la page <a href="index.html#titre-accueil">Accueil</a>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="conteneur pied-contenu">
+      <p>© 2026 Mohamed Charfi – Site web personnel. Tous droits réservés.</p>
+      <p><a href="contact.html">Me contacter</a> · <a href="temoignage.html">Témoignage IIT</a></p>
+    </div>
+  </footer>
+  <script src="js/contact.js"></script>
+</body>
+</html>
